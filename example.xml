@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<yml_catalog date="2026-12-08 18:31">
+  <shop>
+    <name>DemoTech Shop</name>
+    <company>DemoTech (навчальний магазин)</company>
+    <url>https://localhost:5443/</url>
+    <currencies>
+      <currency id="UAH" rate="1" />
+    </currencies>
+    <categories>
+      <category id="1">Комп’ютерні миші</category>
+      <category id="2">Клавіатури</category>
+      <category id="3">Навушники</category>
+    </categories>
+    <offers>
+      <offer id="101" available="true">
+        <price>499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://localhost:5443/static/images/mouse101.jpg</picture>
+        <vendor>DemoTech</vendor>
+        <article>M100</article>
+        <stock_quantity>15</stock_quantity>
+        <name>Мышь DemoTech M100 черная</name>
+        <name_ua>Миша DemoTech M100 чорна</name_ua>
+        <description>Проводная оптическая мышь для ПК.</description>
+        <description_ua>Дротова оптична миша для ПК.</description_ua>
+        <param name="Колір">Чорний</param>
+        <param name="Підключення">Дротове</param>
+      </offer>
+      <offer id="102" available="true">
+        <price>899</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>1</categoryId>
+        <picture>https://localhost:5443/static/images/mouse102.jpg</picture>
+        <vendor>DemoTech</vendor>
+        <article>M200</article>
+        <stock_quantity>8</stock_quantity>
+        <name>Мышь DemoTech M200 белая</name>
+        <name_ua>Миша DemoTech M200 біла</name_ua>
+        <description>Беспроводная оптическая мышь.</description>
+        <description_ua>Бездротова оптична миша.</description_ua>
+        <param name="Колір">Білий</param>
+        <param name="Підключення">Бездротове</param>
+      </offer>
+      <offer id="103" available="true">
+        <price>1299</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://localhost:5443/static/images/keyboard103.jpg</picture>
+        <vendor>DemoTech</vendor>
+        <article>K100</article>
+        <stock_quantity>12</stock_quantity>
+        <name>Клавиатура DemoTech K100 черная</name>
+        <name_ua>Клавіатура DemoTech K100 чорна</name_ua>
+        <description>Проводная мембранная клавиатура.</description>
+        <description_ua>Дротова мембранна клавіатура.</description_ua>
+        <param name="Колір">Чорний</param>
+        <param name="Тип клавіатури">Мембранна</param>
+      </offer>
+      <offer id="104" available="true">
+        <price>2499</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>2</categoryId>
+        <picture>https://localhost:5443/static/images/keyboard104.jpg</picture>
+        <vendor>DemoTech</vendor>
+        <article>K200</article>
+        <stock_quantity>5</stock_quantity>
+        <name>Клавиатура DemoTech K200 серая</name>
+        <name_ua>Клавіатура DemoTech K200 сіра</name_ua>
+        <description>Проводная механическая клавиатура.</description>
+        <description_ua>Дротова механічна клавіатура.</description_ua>
+        <param name="Колір">Сірий</param>
+        <param name="Тип клавіатури">Механічна</param>
+      </offer>
+      <offer id="105" available="false">
+        <price>1599</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>3</categoryId>
+        <picture>https://localhost:5443/static/images/headphones105.jpg</picture>
+        <vendor>DemoTech</vendor>
+        <article>H100</article>
+        <stock_quantity>0</stock_quantity>
+        <name>Наушники DemoTech H100 черные</name>
+        <name_ua>Навушники DemoTech H100 чорні</name_ua>
+        <description>Проводные полноразмерные наушники.</description>
+        <description_ua>Дротові повнорозмірні навушники.</description_ua>
+        <param name="Колір">Чорний</param>
+        <param name="Підключення">Дротове</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

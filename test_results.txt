@@ -1,0 +1,8 @@
+HTTP 200; Content-Type: application/xml; XML parsed OK
+ID=101 price=499 stock=15 available=true; image OK
+ID=102 price=899 stock=8 available=true; image OK
+ID=103 price=1299 stock=12 available=true; image OK
+ID=104 price=2499 stock=5 available=true; image OK
+ID=105 price=1599 stock=0 available=false; image OK
+Categories: 3; offers: 5; ALL CHECKS PASSED
+Live database update: ID=101 price=599 stock=0 available=false; PASS
